@@ -21,3 +21,16 @@ env/
 .DS_Store
 Thumbs.db
 *.log
+
+# Local secrets, runtime data and generated files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3-wal
+*.sqlite3-shm
+build/
+dist/
+*.egg-info/
